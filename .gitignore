@@ -1,0 +1,6 @@
+# Archivos generados por Visual Studio
+.vs/
+Debug/
+Release/
+*.exe
+*.obj
